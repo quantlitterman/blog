@@ -1,0 +1,12 @@
+{
+  "hash": "9e45b6c4f66825db07c0f58c9de17dee",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Kalman Filter for Dynamic Hedge Ratios\"\ndescription: \"Estimating time-varying beta in cointegrated equity pairs.\"\nauthor: \"Your Name\"\ndate: \"2026-11-27\"\ncategories: [Pairs Trading, State Space, Python]\nformat:\n  html:\n    code-fold: true\n    code-summary: \"Show code\"\n---\n\n## Introduction\n\n## Model Formulation\n\nWe model the spread $y_t$ between two assets using a time-varying hedge ratio $\\beta_t$:\n\n$$\ny_t = \\beta_t x_t + \\epsilon_t, \\quad \\epsilon_t \\sim \\mathcal{N}(0, R)\n$$\n\n## Simulation\n\n::: {#8d4532f2 .cell execution_count=1}\n``` {.python .cell-code}\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nrng = np.random.default_rng(42)\nsteps = 200\ntrue_beta = np.cumsum(rng.normal(0, 0.02, steps)) + 1.2\n\nfig, ax = plt.subplots(figsize=(8, 3.5))\nax.plot(true_beta, label=\"True Hedge Ratio\")\nax.set_title(\"Simulated Time-Varying Beta\")\nax.legend()\nplt.tight_layout()\nplt.show()\n```\n\n::: {.cell-output .cell-output-display}\n![](index_files/figure-html/cell-2-output-1.png){width=758 height=326}\n:::\n:::\n\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}
