@@ -6,14 +6,14 @@
       version="2.0">
 <channel>
 <title>My (Quantitative) Finance Blog</title>
-<link>https://your-website-url.example.com/</link>
-<atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
+<link>https://quantlitterman.github.io/blog/</link>
+<atom:link href="https://quantlitterman.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Sat, 28 Nov 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>PCA on Yield Curves - Part 1</title>
-  <link>https://your-website-url.example.com/posts/pca_yield_curve/</link>
+  <link>https://quantlitterman.github.io/blog/posts/pca_yield_curve/</link>
   <description><![CDATA[ 
 
 
@@ -198,7 +198,7 @@ font-style: inherit;">print</span>(pca.components_)</span></code></pre></div></d
 <p>In the paper, the authors find that the first three PCA factors explain more than 96% of the variation in yield differences. The paper has a few plots, one of which is pasted below. The y-axis shows how the yield at each maturity changes when the factor changes by 1 standard deviation (more on this below). This plot shows the intuition behind the factors. Factor 1 is practically constant across all maturities and so is known as “level”. Factor 2 is negative for short maturities and positive for long maturities and so is known as “slope”. Factor 3 is negative for the front end of the yield curve, positive for “middle” maturities and become negative for longer term maturities and so is known as “curvature”.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/pca_yield_curve/pictures/litterman_pca.png" class="img-fluid figure-img"></p>
+<p><img src="https://quantlitterman.github.io/blog/posts/pca_yield_curve/pictures/litterman_pca.png" class="img-fluid figure-img"></p>
 <figcaption>Three PCA factors from Litterman.</figcaption>
 </figure>
 </div>
@@ -219,12 +219,12 @@ font-style: inherit;">print</span>(pca.components_)</span></code></pre></div></d
 <p>We have now covered the necessary theory to begin experimenting with PCA and yield curves on our own. For fetching time series of yield curves we can use the <a href="https://alfred.stlouisfed.org/">ALFRED database</a> - an API provided by the Federal Reserve for pulling vintage data, i.e.&nbsp;data as it was released on that date. As a side note, using vintage data is not so important for yields as these are not revised (to my knowledge), but is very important when backtesting using, say, GDP as such numbers are revised further out in time while still being recorded at that past date. For example, the first release of the GDP at 2020/01/01 might be on the 2020/01/01. This GDP number is then revised at a future date, say, 2020/02/01 while still being recorded as the GDP on 2020/01/01 (I hope this is clear :)).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/pca_yield_curve/pictures/yields_1984_1989.png" class="img-fluid figure-img"></p>
+<p><img src="https://quantlitterman.github.io/blog/posts/pca_yield_curve/pictures/yields_1984_1989.png" class="img-fluid figure-img"></p>
 <figcaption>Applying the above theory to difference-in-yields across 1984 to 1989. Note that I have cheated a little by using a smooth interpolater (specifically PchipInterpolator from scipy) to interpolate missing yields. For example, the 20y yield was discontinued between December 1986 and October 1993.</figcaption>
 </figure>
 </div>
 <p>As we observe, our own plot resembles the Litterman plot quite well with the interpretations staying the same. However, is this structure just due to the time period we used? The Litterman paper does not touch upon this, so I decided to run the pipeline on multiple periods to see if the structure changes. We observe that the overall structure stays the same, while the magnitudes change throughout time.</p>
-<p><img src="https://your-website-url.example.com/posts/pca_yield_curve/pictures/pca_over_time.png" class="img-fluid"></p>
+<p><img src="https://quantlitterman.github.io/blog/posts/pca_yield_curve/pictures/pca_over_time.png" class="img-fluid"></p>
 </section>
 </section>
 <section id="conclusion-future-directions" class="level1">
@@ -240,7 +240,7 @@ font-style: inherit;">print</span>(pca.components_)</span></code></pre></div></d
 Litterman, Robert, and Scheinkman. 1991. <em>Common Factors Affecting Bond Returns</em>.
 </div>
 </div></section></div> ]]></description>
-  <guid>https://your-website-url.example.com/posts/pca_yield_curve/</guid>
+  <guid>https://quantlitterman.github.io/blog/posts/pca_yield_curve/</guid>
   <pubDate>Sat, 28 Nov 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
