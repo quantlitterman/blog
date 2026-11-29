@@ -21,17 +21,10 @@
     "text": "Reconstructing Litterman’s plot using ALFRED\nWe have now covered the necessary theory to begin experimenting with PCA and yield curves on our own. For fetching time series of yield curves we can use the ALFRED database - an API provided by the Federal Reserve for pulling vintage data, i.e. data as it was released on that date. As a side note, using vintage data is not so important for yields as these are not revised (to my knowledge), but is very important when backtesting using, say, GDP as such numbers are revised further out in time while still being recorded at that past date. For example, the first release of the GDP at 2020/01/01 might be on the 2020/01/01. This GDP number is then revised at a future date, say, 2020/02/01 while still being recorded as the GDP on 2020/01/01 (I hope this is clear :)).\n\n\n\nApplying the above theory to difference-in-yields across 1984 to 1989. Note that I have cheated a little by using a smooth interpolater (specifically PchipInterpolator from scipy) to interpolate missing yields. For example, the 20y yield was discontinued between December 1986 and October 1993.\n\n\nAs we observe, our own plot resembles the Litterman plot quite well with the interpretations staying the same. However, is this structure just due to the time period we used? The Litterman paper does not touch upon this, so I decided to run the pipeline on multiple periods to see if the structure changes. We observe that the overall structure stays the same, while the magnitudes change throughout time."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this blog"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "My (Quantitative) Finance Blog",
+    "title": "Quantitative Finance Notes",
     "section": "",
-    "text": "PCA on Yield Curves - Part 1\n\n\n\nLol\n\n\n\n\n\n\nNov 29, 2026\n\n\n\n\n\nNo matching items"
+    "text": "PCA on Yield Curves - Part 1\n\n7 min\n\nA tutorial on how to apply PCA on Yield Curves.\n\n\n\nNov 29, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]
