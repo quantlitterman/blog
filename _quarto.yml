@@ -2,15 +2,27 @@ project:
   type: website
 
 website:
-  description: "A blog built with Quarto"
-  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
+  title: "My (Quantitative) Finance Blog"
+  description: "Posts on topics related to finance that I find interesting."
+  site-url: https://quantlitterman.github.io/blog/
+  navbar:
+    background: light
+    left:
+      - text: "Posts"
+        href: index.qmd
+    right:
+      - icon: github
+        href: https://github.com/quantlitterman/blog
+
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      light: litera
+      dark: darkly
     css: styles.css
+    toc: true
+    code-copy: true
+    smooth-scroll: true
+
 execute:
   freeze: auto
-
-

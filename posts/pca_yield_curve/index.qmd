@@ -1,8 +1,9 @@
 ---
 title: "PCA on Yield Curves - Part 1"
-description: "Lol"
+description: "A tutorial on how to apply PCA on Yield Curves."
 date: "2026-11-29"
 bibliography: references.bib
+image: "pictures/yields_1984_1989.png"
 format:
   html:
     code-fold: false
@@ -19,24 +20,24 @@ Principal Component Analysis (PCA) is a method for reducing the dimensionality o
 
 $$
 X=\begin{bmatrix}
-x_1^T \\
-x_2^T \\
+\mathbf{x}_1^T \\
+\mathbf{x}_2^T \\
 \vdots\\
-x_N^T
+\mathbf{x}_N^T
 \end{bmatrix}
 $$
 
 For example, we might collect a time series of the yield curve. At each time $t$ we may have the 2y, 10y, 20y, and 30y yield from which $K=4$. When performing PCA, we must operate on demeanded matrice $\tilde{X}$ which in practice is found by subtracting the sample mean from the matrix
 
 $$ 
-\bar{x}=\frac{1}{N}\sum_{i}{x_i}
+\bar{\mathbf{x}}=\frac{1}{N}\sum_{i}{\mathbf{x}_i}
 \Rightarrow
-\tilde{X}=\begin{bmatrix}  \tilde{x}_1 \\  \tilde{x}_2 \\  \vdots\\  \tilde{x}_N \end{bmatrix}=\begin{bmatrix}  x_1^T-\bar{x} \\  x_2^T-\bar{x} \\  \vdots\\  x_N^T-\bar{x} \end{bmatrix}  $$
+\tilde{X}=\begin{bmatrix}  \tilde{\mathbf{x}}_1 \\  \tilde{\mathbf{x}}_2 \\  \vdots\\  \tilde{\mathbf{x}}_N \end{bmatrix}=\begin{bmatrix}  \mathbf{x}_1^T-\bar{{\mathbf{x}}} \\  \mathbf{\mathbf{x}}_2^T-\bar{\mathbf{x}} \\  \vdots\\  \mathbf{x}_N^T-\bar{\mathbf{x}} \end{bmatrix}  $$
 
 Now PCA is nothing more than a linear approximation to $\tilde{X}$. Consider the $i'th$ data point $\tilde{x_i}$. PCA transforms this data point into its corresponding *factor realization*
 
 $$
-z_i=V^T\tilde{x}_i
+\mathbf{z}_i=V^T\tilde{\mathbf{x}}_i
 $$
 
 where $V\in\mathbb{R}^{K\times M}$ is the matrix of *factors* (more on this shortly) and $M$ is the chosen dimension of the factor. Typically we choose $M\leq K$ such that the dimensionality is reduced. Now for "selecting" $V$, consider the sample covariance matrix of the demeaned matrix
