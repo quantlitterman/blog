@@ -6,3 +6,14 @@ freeze: true
 
 # Enable banner style title blocks
 title-block-banner: true
+
+comments:
+  giscus:
+    repo: quantlitterman/blog
+    repo-id: "R_kgDOWAmiWA"
+    category: "General"
+    category-id: "DIC_kwDOWAmiWM4DMQ06"
+    mapping: pathname
+    reactions-enabled: true
+    input-position: bottom
+    theme: preferred_color_scheme

@@ -1,5 +1,5 @@
 ---
-title: "test"
+title: "My (Quantitative) Finance Blog"
 listing:
   contents: posts
   feed: true
