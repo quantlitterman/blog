@@ -9,7 +9,7 @@
 <meta name="dcterms.date" content="2026-11-29">
 <meta name="description" content="Lol">
 
-<title>PCA on Yield Curves - Part 1</title>
+<title>PCA on Yield Curves - Part 1 – My (Quantitative) Finance Blog</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -250,7 +250,7 @@ z_N^T
 <section id="example" class="level2">
 <h2 class="anchored" data-anchor-id="example">Example</h2>
 <p>As a simple example, we calculate <span class="math inline">\(V\)</span> manually for a <span class="math inline">\(4\times3\)</span> dataset in Python</p>
-<div id="a611d136" class="cell" data-execution_count="1">
+<div id="8af1a70b" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">42</span>)</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -281,7 +281,7 @@ z_N^T
 </div>
 </div>
 <p>We can verify the computed <span class="math inline">\(V\)</span> matrix by comparing it against the one calculated using sklearn.</p>
-<div id="b679c264" class="cell" data-execution_count="2">
+<div id="1da018a5" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.decomposition <span class="im">import</span> PCA</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>

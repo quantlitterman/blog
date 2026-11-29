@@ -5,7 +5,7 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>test</title>
+<title>My (Quantitative) Finance Blog</title>
 <link>https://your-website-url.example.com/</link>
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
@@ -42,7 +42,7 @@
 <section id="example" class="level2">
 <h2 class="anchored" data-anchor-id="example">Example</h2>
 <p>As a simple example, we calculate <img src="https://latex.codecogs.com/png.latex?V"> manually for a <img src="https://latex.codecogs.com/png.latex?4%5Ctimes3"> dataset in Python</p>
-<div id="a611d136" class="cell" data-execution_count="1">
+<div id="8af1a70b" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
@@ -137,7 +137,7 @@ font-style: inherit;">print</span>(V)</span></code></pre></div></div>
 </div>
 </div>
 <p>We can verify the computed <img src="https://latex.codecogs.com/png.latex?V"> matrix by comparing it against the one calculated using sklearn.</p>
-<div id="b679c264" class="cell" data-execution_count="2">
+<div id="1da018a5" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">from</span> sklearn.decomposition <span class="im" style="color: #00769E;
